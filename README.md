@@ -1,2 +1,2 @@
 # executive-sales-intelligence
-Strategic sales analytics project with predictive modeling
+Transforming sales data into executive-level strategic insights with predictive modeling.
